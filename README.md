@@ -7,15 +7,11 @@ I like building useful things: operational tools, data products and the occasion
 ## Projects
 
 - **Project Ahara** — meal planning and ingredient management
-- **Queopardy** — a chat-based trivia game built around structured data
-- **Project Echo** — self-hosted narration for technical demos
 - **London Rental Insights** — rental market analysis using statistics and machine learning
-- **Operational Decisioning** — synthetic workflows for turning events into decisions
+- **Banking Churn Analysis** - understanding the drivers behind customer churn in the banking industry
 
 ## Stack
 
-Python · TypeScript · SQL · React · Django · Palantir Foundry
+Python · TypeScript · SQL · React · Palantir Foundry
 
 MSc Business Analytics, Imperial College London
-
-Running · tennis · coffee
