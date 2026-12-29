@@ -6,7 +6,7 @@ I like building useful things: operational tools, data products and the occasion
 
 ## Projects
 
-- **[Project Ahara](#)** — meal planning and ingredient management
+- **Project Ahara** — meal planning and ingredient management
 - **Queopardy** — a chat-based trivia game built around structured data
 - **Project Echo** — self-hosted narration for technical demos
 - **London Rental Insights** — rental market analysis using statistics and machine learning
